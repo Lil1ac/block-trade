@@ -1,7 +1,5 @@
 # BlockTrade - 基于区块链的去中心化物品交易平台
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
 ## 📖 项目简介
 
 BlockTrade 是一个基于以太坊区块链的去中心化物品交易平台，旨在解决传统中心化交易平台的信任问题、高手续费和数据不透明等痛点。通过区块链技术，我们实现了无需中介的直接交易，确保交易的安全性、透明性和不可篡改性。

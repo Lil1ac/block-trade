@@ -233,21 +233,6 @@ npm run dev
 - **Sepolia Etherscan**：https://sepolia.etherscan.io/ (测试网)
 - **Goerli Etherscan**：https://goerli.etherscan.io/ (测试网)
 
-## 📄 许可证
-
-本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情。
-
-## 🤝 贡献
-
-欢迎提交 Issue 和 Pull Request 来改进项目！
-
-## 📞 联系方式
-
-如有问题或建议，请通过以下方式联系：
-
-- 项目地址：https://github.com/yourusername/blocktrade
-- 邮箱：your.email@example.com
-
 ## 📈 未来规划
 
 - [ ] 物品搜索和筛选功能
